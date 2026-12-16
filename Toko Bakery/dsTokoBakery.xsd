@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsTokoBakery"
+           targetNamespace="http://tempuri.org/dsTokoBakery.xsd"
+           xmlns:mstns="http://tempuri.org/dsTokoBakery.xsd"
+           xmlns="http://tempuri.org/dsTokoBakery.xsd"
+           xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           xmlns:msdata="urn:schemas-microsoft-com:xml-msdata"
+           attributeFormDefault="qualified"
+           elementFormDefault="qualified">
+  <xs:element name="dsTokoBakery" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Penjualan">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TGL_TRANSAKSI" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="NO_TRANSAKSI" type="xs:int" minOccurs="0" />
+              <xs:element name="NAMA_PELANGGAN" type="xs:string" minOccurs="0" />
+              <xs:element name="NAMA_PRODUK" type="xs:string" minOccurs="0" />
+              <xs:element name="QTY" type="xs:int" minOccurs="0" />
+              <xs:element name="HARGA_SATUAN" type="xs:decimal" minOccurs="0" />
+              <xs:element name="SUBTOTAL" type="xs:decimal" minOccurs="0" />
+              <xs:element name="STATUS_BAYAR" type="xs:string" minOccurs="0" />
+              <xs:element name="STATUS_PESANAN" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
